@@ -1,0 +1,131 @@
+* {
+    font-family: 'Oswald', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+section {
+   width: 60%;
+   height: 100%;
+   margin-top: 20%;
+   padding-left: 136px;
+}
+
+h1 {
+    width: 368px;
+    font-size: 28px;
+    line-height: 48px;
+    color: #5D5D7D;
+}
+
+button {
+    width: 269px;
+    height: 62px;
+    font-weight: 400;
+    font-size: 24px;
+    border: none;
+    border-radius: 50px;
+    color: #FFFFFF;
+    background-color: #9499EA;
+    cursor: pointer;
+}
+
+.main-container {
+    display: inline-block;
+}
+
+aside {
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    right: 0px;
+    background-color: #E5E5EA;
+}
+
+header {
+    width: 376px;
+    height: 41px;
+    margin: 20px 0 0 40px;
+
+}
+
+a {
+    text-decoration: none;
+    margin-right: 29px;
+    font-weight: 400;
+    font-size: 28px;
+    color: #5D5D7D;
+}
+
+#sup {
+    opacity: 40%;
+}
+
+img {
+    width: 455px;
+    height: 561px;
+    position: relative;
+    top: 190px;
+    right: 135px;
+}
+
+/*///////////////////////////////////////////////////////////////////////////////////*/
+
+@media screen and (max-width: 1300px) {
+
+    section {
+    width: 100%;
+    height: 50%;
+    padding: 0;
+    margin: 0;
+    }
+
+    aside {
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 40px;
+    }
+
+    .main-container {
+        display: block;
+    }
+
+    h1 {
+        width: auto;
+        font-size: 53px;
+        line-height: 52px;
+        text-align: center;
+        margin: 58px 50px 0 50px;
+    }
+    
+    p {
+        margin: 0 40px 0;
+        width: auto;
+        opacity: 60%;
+        font-size: 20px;
+        line-height: 24px;
+        text-align: center;
+    }
+
+    button {
+        display: block;
+        margin: 0 auto;
+        margin-bottom: 70px;
+    }
+
+    img {
+        position: static;
+        max-width: 90%;
+        height: auto;
+        margin: auto;
+        display: block;
+    }
+
+    header {
+        display: none;
+    }
+
+}
+
