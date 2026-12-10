@@ -14,8 +14,19 @@ section {
 
 h1 {
     width: 368px;
+    font-size: 70px;
+    line-height: 80px;
+    font-weight: 400;
+    color: #5D5D7D;
+}
+
+p {
+    margin: 15px 0;
+    width: 540px;
+    font-weight: 400;
     font-size: 28px;
     line-height: 48px;
+    opacity: 60%;
     color: #5D5D7D;
 }
 
