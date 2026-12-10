@@ -9,3 +9,7 @@
 <p>- CSS</p>
 <br>
 <br> 
+<h2>Versão Desktop</h2>
+<br>
+<br> 
+<img src="https://github.com/kauuan-ms13/projeto-responsivo-pc-mobile/blob/master/img-desktop.png?raw=true" />
